@@ -320,6 +320,56 @@
       "hash": "c5926928d54db617fe6ca5eeefe7105d8ea93ebe407e3e9847554ea9cffc3f48",
       "anchorTx": "d4a635dbfd86eaaada41953ab4fbc61f17c4eba45f82c8aabc4cffa93174a0dd",
       "anchoredAt": "2026-12-07T03:23:22.449Z"
+    },
+    {
+      "seq": 18,
+      "ts": "2026-12-07T04:41:20.755Z",
+      "type": "served",
+      "badge": "JyP9VKcXWZGYGyA9RHYkE",
+      "payer": "4TWoKjJCmVoRGTGbXACRxnDEBGh1TtW6mWov43KQvVXaJLnRXU",
+      "detail": {
+        "product": "pretoken-protocol-ranking",
+        "priceMicroCcd": "500000",
+        "settleTx": "0871af5795c72d0515e2b5338a6ed47eb7296de3a1f56779a380e416ce61a1ea",
+        "settleExplorer": "https://testnet.ccdscan.io/?dcount=1&dentity=transaction&dtransactionHash=0871af5795c72d0515e2b5338a6ed47eb7296de3a1f56779a380e416ce61a1ea"
+      },
+      "prevHash": "c5926928d54db617fe6ca5eeefe7105d8ea93ebe407e3e9847554ea9cffc3f48",
+      "hash": "9ee4561c01e8a96e023de413f92e1c4044d28119fb13214efe6b0962ceacfb82",
+      "anchorTx": "c9fb72ff9ff204fda0c8c1dbc3a0cf552d299a1692d76160b936f201826de0f5",
+      "anchoredAt": "2026-12-07T04:41:30.251Z"
+    },
+    {
+      "seq": 19,
+      "ts": "2026-12-07T04:41:21.694Z",
+      "type": "refused",
+      "badge": null,
+      "payer": null,
+      "detail": {
+        "reason": "badge_missing",
+        "path": "/v1/report/pretoken"
+      },
+      "prevHash": "9ee4561c01e8a96e023de413f92e1c4044d28119fb13214efe6b0962ceacfb82",
+      "hash": "c996ed1897641afa6d95a8d098e0b02b143e8d9d8abe4f17b21161385e6dbcaf",
+      "anchorTx": "7b9449b25add4b4449ddf34bdea16f41b2a2798b500b2e5d2e6d54d7483adcff",
+      "anchoredAt": "2026-12-07T04:41:49.009Z"
+    },
+    {
+      "seq": 20,
+      "ts": "2026-12-07T04:41:24.109Z",
+      "type": "refused",
+      "badge": "JyP9VKcXWZGYGyA9RHYkE",
+      "payer": "4N24u6611ofNxsarhCeMGHds5mgLfrtoHc1dtqX2WkW5SDND8s",
+      "detail": {
+        "reason": "payer_mismatch",
+        "allowedPayers": [
+          "4TWoKjJCmVoRGTGbXACRxnDEBGh1TtW6mWov43KQvVXaJLnRXU",
+          "4TWoKjJCmVoRGTGbXACRxnDEBGh1TtW6mWov43KQvVXaJLnRXU"
+        ]
+      },
+      "prevHash": "c996ed1897641afa6d95a8d098e0b02b143e8d9d8abe4f17b21161385e6dbcaf",
+      "hash": "8ae39a0d141396fbd47b3e3911a1ba1606e32524f008bba0563ce33b0650faa0",
+      "anchorTx": "beb25ee0da8771c27ee7fa75a5b4561c76acdbe746199ae76a54d5ece16dcc23",
+      "anchoredAt": "2026-12-07T04:42:03.701Z"
     }
   ]
 }

@@ -86,8 +86,8 @@
       "explorer": "https://testnet.ccdscan.io/?dcount=1&dentity=transaction&dtransactionHash=c5a83dd6a4d3fd22a550d623aae6539681943484b83dc3806ad127bce426de40"
     },
     "x402Settle": {
-      "hash": "18d26fb5199d721c1345e493f9bb37da5a0a622dd0c66c1756ecaedebaae93ed",
-      "explorer": "https://testnet.ccdscan.io/?dcount=1&dentity=transaction&dtransactionHash=18d26fb5199d721c1345e493f9bb37da5a0a622dd0c66c1756ecaedebaae93ed"
+      "hash": "0871af5795c72d0515e2b5338a6ed47eb7296de3a1f56779a380e416ce61a1ea",
+      "explorer": "https://testnet.ccdscan.io/?dcount=1&dentity=transaction&dtransactionHash=0871af5795c72d0515e2b5338a6ed47eb7296de3a1f56779a380e416ce61a1ea"
     },
     "x402Settle2": {
       "hash": "126e3e6e3f806da316cd63b22d905b9bf812f215b8de1ad17158a615721f1c67",
@@ -210,7 +210,7 @@
     }
   },
   "audit": {
-    "head": "c5926928d54db617fe6ca5eeefe7105d8ea93ebe407e3e9847554ea9cffc3f48",
+    "head": "8ae39a0d141396fbd47b3e3911a1ba1606e32524f008bba0563ce33b0650faa0",
     "entries": [
       {
         "seq": 0,
@@ -337,13 +337,34 @@
         "hash": "c5926928d54db617fe6ca5eeefe7105d8ea93ebe407e3e9847554ea9cffc3f48",
         "anchorTx": "d4a635dbfd86eaaada41953ab4fbc61f17c4eba45f82c8aabc4cffa93174a0dd",
         "explorer": "https://testnet.ccdscan.io/?dcount=1&dentity=transaction&dtransactionHash=d4a635dbfd86eaaada41953ab4fbc61f17c4eba45f82c8aabc4cffa93174a0dd"
+      },
+      {
+        "seq": 18,
+        "type": "served",
+        "hash": "9ee4561c01e8a96e023de413f92e1c4044d28119fb13214efe6b0962ceacfb82",
+        "anchorTx": "c9fb72ff9ff204fda0c8c1dbc3a0cf552d299a1692d76160b936f201826de0f5",
+        "explorer": "https://testnet.ccdscan.io/?dcount=1&dentity=transaction&dtransactionHash=c9fb72ff9ff204fda0c8c1dbc3a0cf552d299a1692d76160b936f201826de0f5"
+      },
+      {
+        "seq": 19,
+        "type": "refused",
+        "hash": "c996ed1897641afa6d95a8d098e0b02b143e8d9d8abe4f17b21161385e6dbcaf",
+        "anchorTx": "7b9449b25add4b4449ddf34bdea16f41b2a2798b500b2e5d2e6d54d7483adcff",
+        "explorer": "https://testnet.ccdscan.io/?dcount=1&dentity=transaction&dtransactionHash=7b9449b25add4b4449ddf34bdea16f41b2a2798b500b2e5d2e6d54d7483adcff"
+      },
+      {
+        "seq": 20,
+        "type": "refused",
+        "hash": "8ae39a0d141396fbd47b3e3911a1ba1606e32524f008bba0563ce33b0650faa0",
+        "anchorTx": "beb25ee0da8771c27ee7fa75a5b4561c76acdbe746199ae76a54d5ece16dcc23",
+        "explorer": "https://testnet.ccdscan.io/?dcount=1&dentity=transaction&dtransactionHash=beb25ee0da8771c27ee7fa75a5b4561c76acdbe746199ae76a54d5ece16dcc23"
       }
     ],
-    "setAuditHeadTx": "d886a50da84f40139ae041cfd7c18a5152e95fccc158180c706b12ba60635634",
+    "setAuditHeadTx": "6752ae8e8b0fa2639801ec1e647f8e8e7fe2d6a0107f38c5cb55028392e9f9e7",
     "metadataKey": "audithead",
     "metadataNote": "CIS-8004 metadata values must be valid UTF-8; the head hash is stored as hex text."
   },
   "x402": {
-    "lastSettleTx": "18d26fb5199d721c1345e493f9bb37da5a0a622dd0c66c1756ecaedebaae93ed"
+    "lastSettleTx": "0871af5795c72d0515e2b5338a6ed47eb7296de3a1f56779a380e416ce61a1ea"
   }
 }
