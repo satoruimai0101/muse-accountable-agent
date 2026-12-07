@@ -1,0 +1,424 @@
+{
+  "product": "pretoken-protocol-ranking",
+  "version": "1.0.0",
+  "generatedAt": "2026-12-07T03:13:17.708Z",
+  "source": "defillama-live",
+  "universe": {
+    "protocolsScanned": 9196,
+    "pretokenAbove1mUsd": 475
+  },
+  "methodology": "Pre-token = no token symbol and no CoinGecko id in DeFiLlama. Universe filtered to TVL >= $1M, excluding CEX and Chain categories. Score = 100 * (0.7 * log10(TVL)/log10(max TVL in universe) + 0.3 * (clamp(change_7d, -50, 100) + 50)/150). Signals: large-tvl (TVL >= $100M), momentum-7d (7d change >= +10%), multi-chain (>= 3 chains).",
+  "disclaimer": "Informational ranking only. Pre-token status does not imply a future airdrop or token launch. Not financial advice.",
+  "entries": [
+    {
+      "rank": 1,
+      "name": "Defi Saver Asset Management",
+      "slug": "defi-saver-asset-management",
+      "category": "CDP Manager",
+      "chains": [
+        "Ethereum",
+        "Arbitrum",
+        "Optimism",
+        "Base"
+      ],
+      "tvlUsd": 398626980,
+      "change7dPct": 69.12,
+      "listedAt": null,
+      "url": "https://defisaver.com/",
+      "score": 85.6,
+      "signals": [
+        "large-tvl",
+        "momentum-7d",
+        "multi-chain"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Flex",
+      "slug": "flex",
+      "category": "Lending",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 7524714,
+      "change7dPct": 208.62,
+      "listedAt": "2026-05-20",
+      "url": "https://flexmeow.com/",
+      "score": 79.4,
+      "signals": [
+        "momentum-7d"
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "USDT0",
+      "slug": "usdt0",
+      "category": "Bridge",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 3479547237,
+      "change7dPct": -1.44,
+      "listedAt": "2025-03-13",
+      "url": "https://usdt0.to",
+      "score": 78.3,
+      "signals": [
+        "large-tvl"
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "Binance staked ETH",
+      "slug": "binance-staked-eth",
+      "category": "Liquid Staking",
+      "chains": [
+        "Ethereum",
+        "Binance"
+      ],
+      "tvlUsd": 5557775103,
+      "change7dPct": -13.73,
+      "listedAt": "2023-04-29",
+      "url": "https://www.binance.com/en/wbeth",
+      "score": 77.3,
+      "signals": [
+        "large-tvl"
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Reti Pooling",
+      "slug": "reti-pooling",
+      "category": "Staking Pool",
+      "chains": [
+        "Algorand"
+      ],
+      "tvlUsd": 91327572,
+      "change7dPct": 50.22,
+      "listedAt": "2025-01-24",
+      "url": "https://reti.nodely.io/",
+      "score": 77.2,
+      "signals": [
+        "momentum-7d"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Sentora Curator",
+      "slug": "sentora-curator",
+      "category": "Risk Curators",
+      "chains": [
+        "Ethereum",
+        "Ink",
+        "Solana",
+        "Tempo"
+      ],
+      "tvlUsd": 2504638926,
+      "change7dPct": -8,
+      "listedAt": "2025-10-03",
+      "url": "https://sentora.com/",
+      "score": 75.9,
+      "signals": [
+        "large-tvl",
+        "multi-chain"
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Fira",
+      "slug": "fira",
+      "category": "Lending",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 33848157,
+      "change7dPct": 58.43,
+      "listedAt": "2026-01-27",
+      "url": "https://www.fira.money/",
+      "score": 75.8,
+      "signals": [
+        "momentum-7d"
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "WBTC",
+      "slug": "wbtc",
+      "category": "Bridge",
+      "chains": [
+        "Bitcoin"
+      ],
+      "tvlUsd": 5471416996,
+      "change7dPct": -21.46,
+      "listedAt": null,
+      "url": "https://wbtc.network/",
+      "score": 75.7,
+      "signals": [
+        "large-tvl"
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "CCIP",
+      "slug": "ccip",
+      "category": "Bridge",
+      "chains": [
+        "Ethereum",
+        "Solana",
+        "Avalanche",
+        "Hyperliquid L1",
+        "Base",
+        "Arbitrum",
+        "Bittensor EVM",
+        "Ronin",
+        "0G",
+        "Pharos",
+        "Optimism",
+        "Binance",
+        "BOB",
+        "Astar",
+        "World Chain",
+        "zkSync Era",
+        "Polygon",
+        "Linea",
+        "HashKey Chain",
+        "Sonic",
+        "Shibarium"
+      ],
+      "tvlUsd": 1576361375,
+      "change7dPct": -3.82,
+      "listedAt": "2026-06-02",
+      "url": "https://chain.link/cross-chain",
+      "score": 75.3,
+      "signals": [
+        "large-tvl",
+        "multi-chain"
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "Defa By InvoiceMate",
+      "slug": "defa-by-invoicemate",
+      "category": "RWA",
+      "chains": [
+        "Starknet",
+        "Stellar",
+        "ZIGChain"
+      ],
+      "tvlUsd": 12338151,
+      "change7dPct": 71.62,
+      "listedAt": "2026-02-25",
+      "url": "https://imdefa.com/",
+      "score": 75.3,
+      "signals": [
+        "momentum-7d",
+        "multi-chain"
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "Tydro",
+      "slug": "tydro",
+      "category": "Lending",
+      "chains": [
+        "Ink"
+      ],
+      "tvlUsd": 508595415,
+      "change7dPct": 11.9,
+      "listedAt": "2025-10-16",
+      "url": "https://tydro.com/",
+      "score": 74.9,
+      "signals": [
+        "large-tvl",
+        "momentum-7d"
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "Templar Precept",
+      "slug": "templar-precept",
+      "category": "Lending",
+      "chains": [
+        "Stellar"
+      ],
+      "tvlUsd": 1479685,
+      "change7dPct": 2527730.99,
+      "listedAt": "2026-11-04",
+      "url": "https://precept.templarfi.org",
+      "score": 74.3,
+      "signals": [
+        "momentum-7d"
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "Base Bridge",
+      "slug": "base-bridge",
+      "category": "Canonical Bridge",
+      "chains": [
+        "Ethereum"
+      ],
+      "tvlUsd": 2229184073,
+      "change7dPct": -15.69,
+      "listedAt": null,
+      "url": "https://docs.base.org/base-chain/network-information/bridges-mainnet",
+      "score": 74,
+      "signals": [
+        "large-tvl"
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "Unit",
+      "slug": "unit",
+      "category": "Bridge",
+      "chains": [
+        "Bitcoin",
+        "Zcash",
+        "Ethereum",
+        "Solana",
+        "Plasma",
+        "Monad",
+        "Base",
+        "Avalanche"
+      ],
+      "tvlUsd": 842925707,
+      "change7dPct": -2.17,
+      "listedAt": "2025-02-14",
+      "url": "https://hyperunit.xyz/deposit",
+      "score": 73.7,
+      "signals": [
+        "large-tvl",
+        "multi-chain"
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "Binance Bitcoin",
+      "slug": "binance-bitcoin",
+      "category": "Bridge",
+      "chains": [
+        "Bitcoin"
+      ],
+      "tvlUsd": 3134515139,
+      "change7dPct": -23.21,
+      "listedAt": "2024-08-22",
+      "url": "https://www.binance.com/en/collateral-btokens",
+      "score": 73.6,
+      "signals": [
+        "large-tvl"
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "Figure Markets Exchange",
+      "slug": "figure-markets-exchange",
+      "category": "OTC Marketplace",
+      "chains": [
+        "Provenance"
+      ],
+      "tvlUsd": 150428155,
+      "change7dPct": 23.39,
+      "listedAt": "2025-07-28",
+      "url": "https://www.figuremarkets.com/crypto-exchange/",
+      "score": 73.4,
+      "signals": [
+        "large-tvl",
+        "momentum-7d"
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "Steakhouse Financial",
+      "slug": "steakhouse-financial",
+      "category": "Risk Curators",
+      "chains": [
+        "Base",
+        "Ethereum",
+        "Robinhood Chain",
+        "Arbitrum",
+        "Solana",
+        "Monad",
+        "Arc",
+        "Katana",
+        "Polygon",
+        "Unichain",
+        "Corn"
+      ],
+      "tvlUsd": 2032374663,
+      "change7dPct": -17.8,
+      "listedAt": "2025-05-20",
+      "url": "https://www.steakhouse.financial/",
+      "score": 73.3,
+      "signals": [
+        "large-tvl",
+        "multi-chain"
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "RocketSwap Anubis V2",
+      "slug": "rocketswap-anubis-v2",
+      "category": "Dexs",
+      "chains": [
+        "Anubis"
+      ],
+      "tvlUsd": 423479020,
+      "change7dPct": 3.88,
+      "listedAt": "2026-06-30",
+      "url": null,
+      "score": 72.7,
+      "signals": [
+        "large-tvl"
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "Nexus BTC",
+      "slug": "nexus-btc",
+      "category": "Bridge",
+      "chains": [
+        "Bitcoin"
+      ],
+      "tvlUsd": 293132062,
+      "change7dPct": 9.51,
+      "listedAt": "2024-12-03",
+      "url": "https://www.bit.com/",
+      "score": 72.7,
+      "signals": [
+        "large-tvl"
+      ]
+    },
+    {
+      "rank": 20,
+      "name": "Upshift",
+      "slug": "upshift",
+      "category": "Onchain Capital Allocator",
+      "chains": [
+        "Ethereum",
+        "Stellar",
+        "Flare",
+        "Monad",
+        "Hyperliquid L1",
+        "Avalanche",
+        "Solana",
+        "Fluent",
+        "Plasma",
+        "Base",
+        "Citrea",
+        "Binance",
+        "Mezo",
+        "Ink",
+        "Sui"
+      ],
+      "tvlUsd": 517962335,
+      "change7dPct": 0.09,
+      "listedAt": "2024-12-04",
+      "url": "https://app.upshift.finance",
+      "score": 72.6,
+      "signals": [
+        "large-tvl",
+        "multi-chain"
+      ]
+    }
+  ]
+}

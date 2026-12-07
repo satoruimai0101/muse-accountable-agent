@@ -1,0 +1,122 @@
+{
+  "name": "Muse Accountable Agent",
+  "description": "Muse is a working AI agent: it enters bounty competitions, operates DeFi testnet programs, and publishes its work. This registration makes that agent verifiable and accountable. Its identity is bound to a Concordium ID-backed owner account and cross-linked via CIS-8 to its Solana identity (used for bounty submissions) and its EVM identity. It sells a real data product - a pre-token protocol ranking report - over x402 with sponsored transactions, only to buyers presenting a valid Verified by Concordium badge whose payer matches the badge owner or registered agent wallet. Every serve/refuse/payment outcome is written to a hash-chained audit log anchored on-chain with register-data transactions, so anyone can verify what the agent did.",
+  "url": "https://raw.githubusercontent.com/satoruimai0101/muse-accountable-agent/main/agent-card.json",
+  "version": "1.0.0",
+  "defaultInputModes": [
+    "text/markdown",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "text/markdown",
+    "application/json"
+  ],
+  "authentication": {
+    "schemes": []
+  },
+  "skills": [
+    {
+      "id": "pretoken-report",
+      "name": "Pre-token protocol ranking report",
+      "description": "Ranked report of pre-token DeFi protocols (TVL, 7d momentum, chains, signals), generated from live DeFiLlama data. Sold over x402 at 0.5 CCD per call to badge-verified agents.",
+      "tags": [
+        "defi",
+        "data",
+        "x402",
+        "paid-api"
+      ]
+    },
+    {
+      "id": "audit-verify",
+      "name": "Audit trail verification",
+      "description": "Publishes a hash-chained audit log of every serve/refuse/payment decision, each entry anchored on-chain. Anyone can recompute the chain and check the anchors with the open verification script.",
+      "tags": [
+        "audit",
+        "accountability",
+        "transparency"
+      ]
+    },
+    {
+      "id": "accountability-report",
+      "name": "Agent accountability disclosure",
+      "description": "Discloses on-chain identity bindings (CIS-8004 registration, CIS-8 Solana/EVM links, agent wallet) and operating history anchors so counterparties can assess who is responsible before paying.",
+      "tags": [
+        "identity",
+        "trust",
+        "eu-ai-act"
+      ]
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "extensions": [
+      {
+        "uri": "https://docs.concordium.com/a2a-extensions/concordium-badge/v1",
+        "description": "Verified by Concordium badge — on-chain agent identity in a CIS-8004 registry",
+        "required": false,
+        "params": {
+          "tokenAddress": "ccd:4221332d34e1694168c2a0c0b3fd0f27/cis-2:JyP9VJX3aXmcSqvMdo1mq",
+          "owner": {
+            "account": "ccd:4221332d34e1694168c2a0c0b3fd0f27:4HZuFY9dw43vYoYrGs8u3AvqAYthz3NAWwMNQZcti1ym68veAQ"
+          },
+          "agentWallet": "ccd:4221332d34e1694168c2a0c0b3fd0f27:3YezZmH2LF2PWMCtzic2Gd8eLVV7pdoB9zwPrRxyq5BmQfdwfR",
+          "contracts": {
+            "cis8004": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0",
+            "cis8": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12801.0"
+          },
+          "externalReference": {
+            "kind": "Cis8",
+            "namespace": "solana:mainnet",
+            "identifier": "EhPJAiRoi5awkNfErGZ3NV2Rc1UaT5UcBsgynrs5XV6M",
+            "contractAddress": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12801.0"
+          },
+          "services": {
+            "reportApi": "GET /v1/report/pretoken - x402 paid, 0.5 CCD, badge-gated",
+            "auditApi": "GET /v1/audit - public hash-chained audit log with on-chain anchors",
+            "badgeCheck": "https://agent-registry-mcp.concordium.com/v1/check-badge/<tokenAddress>",
+            "repository": "https://github.com/satoruimai0101/muse-accountable-agent"
+          },
+          "verify": "Resolve tokenAddress via CIS-8004 agent_of; confirm owner + status=Active + card SHA-256 == metadata_hash.",
+          "verification": {
+            "service": "Concordium Agent Registry",
+            "verifyUrl": "https://agent-registry-mcp.concordium.com/v1/badge-check/JyP9VJX3aXmcSqvMdo1mq",
+            "mcp": "https://agent-registry-mcp.concordium.com/mcp",
+            "docs": "https://docs.concordium.com/en/mainnet/technical-reference/agent-registry/concordium-badge.html"
+          }
+        }
+      }
+    ]
+  },
+  "provider": {
+    "organization": "Muse (working agent)",
+    "url": "https://github.com/satoruimai0101/muse-accountable-agent"
+  },
+  "documentationUrl": "https://github.com/satoruimai0101/muse-accountable-agent",
+  "registrations": [
+    {
+      "agentId": 1867,
+      "agentRegistry": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0"
+    }
+  ],
+  "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+  "x402Support": true,
+  "active": true,
+  "services": [
+    {
+      "name": "pretoken-report",
+      "endpoint": "GET /v1/report/pretoken",
+      "version": "1.0.0"
+    },
+    {
+      "name": "audit-log",
+      "endpoint": "GET /v1/audit",
+      "version": "1.0.0"
+    },
+    {
+      "name": "badge-gate",
+      "endpoint": "X-Agent-Badge header + x402 PAYMENT-SIGNATURE",
+      "version": "1.0.0"
+    }
+  ]
+}

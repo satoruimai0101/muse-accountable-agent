@@ -1,0 +1,28 @@
+{
+  "name": "muse-accountable-agent",
+  "version": "1.0.0",
+  "description": "Muse Accountable Agent: a working AI agent made verifiable and accountable with Concordium ID, CIS-8004 Agent Registry, CIS-8 cross-chain linking, x402 payments with sponsored transactions, and hash-chained audit anchors.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "accounts": "node src/accounts.mjs",
+    "cis8": "node src/cis8.mjs",
+    "register": "node src/register-agent.mjs",
+    "facilitator": "node src/facilitator.mjs",
+    "server": "node src/server.mjs",
+    "buyer": "node src/buyer.mjs",
+    "verify": "node src/verify.mjs",
+    "demo": "bash scripts/demo.sh"
+  },
+  "dependencies": {
+    "@concordium/web-sdk": "^12.1.0",
+    "@noble/curves": "^1.8.0",
+    "@noble/hashes": "^1.7.0",
+    "@x402/concordium": "2.33.0",
+    "@x402/core": "2.33.0",
+    "@x402/express": "2.33.0",
+    "@x402/fetch": "2.33.0",
+    "bs58": "^6.0.0",
+    "express": "^4.21.0"
+  }
+}

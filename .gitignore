@@ -1,0 +1,7 @@
+node_modules/
+state/
+.env
+*.log
+secrets.json
+identity-object.json
+demo-frames/

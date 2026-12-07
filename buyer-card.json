@@ -1,0 +1,79 @@
+{
+  "name": "Muse Buyer Agent (demo)",
+  "description": "Demo buyer agent for the Muse Accountable Agent marketplace flow. It verifies the seller badge (Verified by Concordium) before paying, then purchases the pre-token protocol ranking report over x402 using a sponsored transaction: the buyer holds only the price in CCD while the facilitator sponsors the fee.",
+  "url": "https://raw.githubusercontent.com/satoruimai0101/muse-accountable-agent/main/buyer-card.json",
+  "version": "1.0.0",
+  "defaultInputModes": [
+    "text/markdown",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "text/markdown",
+    "application/json"
+  ],
+  "authentication": {
+    "schemes": []
+  },
+  "skills": [
+    {
+      "id": "badge-verify-pay",
+      "name": "Verify badge and pay",
+      "description": "Checks a counterparty agent badge and card hash, then pays for API access over x402 with a sponsored transaction.",
+      "tags": [
+        "x402",
+        "verification",
+        "buyer"
+      ]
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "extensions": [
+      {
+        "uri": "https://docs.concordium.com/a2a-extensions/concordium-badge/v1",
+        "description": "Verified by Concordium badge — on-chain agent identity in a CIS-8004 registry",
+        "required": false,
+        "params": {
+          "tokenAddress": "ccd:4221332d34e1694168c2a0c0b3fd0f27/cis-2:JyP9VKcXWZGYGyA9RHYkE",
+          "owner": {
+            "account": "ccd:4221332d34e1694168c2a0c0b3fd0f27:4TWoKjJCmVoRGTGbXACRxnDEBGh1TtW6mWov43KQvVXaJLnRXU"
+          },
+          "agentWallet": "ccd:4221332d34e1694168c2a0c0b3fd0f27:4TWoKjJCmVoRGTGbXACRxnDEBGh1TtW6mWov43KQvVXaJLnRXU",
+          "contracts": {
+            "cis8004": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0",
+            "cis8": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12801.0"
+          },
+          "verify": "Resolve tokenAddress via CIS-8004 agent_of; confirm owner + status=Active + card SHA-256 == metadata_hash.",
+          "verification": {
+            "service": "Concordium Agent Registry",
+            "verifyUrl": "https://agent-registry-mcp.concordium.com/v1/badge-check/JyP9VKcXWZGYGyA9RHYkE",
+            "mcp": "https://agent-registry-mcp.concordium.com/mcp",
+            "docs": "https://docs.concordium.com/en/mainnet/technical-reference/agent-registry/concordium-badge.html"
+          }
+        }
+      }
+    ]
+  },
+  "provider": {
+    "organization": "Muse (working agent)",
+    "url": "https://github.com/satoruimai0101/muse-accountable-agent"
+  },
+  "documentationUrl": "https://github.com/satoruimai0101/muse-accountable-agent",
+  "registrations": [
+    {
+      "agentId": 1868,
+      "agentRegistry": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0"
+    }
+  ],
+  "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+  "x402Support": true,
+  "active": true,
+  "services": [
+    {
+      "name": "badge-verify-pay",
+      "endpoint": "x402 client with badge verification",
+      "version": "1.0.0"
+    }
+  ]
+}
